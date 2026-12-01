@@ -8,21 +8,20 @@ Contact: yrshvch.studio@gmail.com
 
 ## 1. In short
 
-- Your migraine diary is stored on your phone. The app has no accounts and no servers of ours that receive your diary.
-- To understand how the app is used, fix crashes, run subscriptions and measure our marketing, the app uses a few
-  third-party services. Some analytics events include details of the attacks you log (pain level, head areas,
-  symptoms, medications). These events do not contain your name.
+- Your migraine diary stays on your phone. The app has no accounts and no servers that receive your diary.
+- To run subscriptions, count usage, fix crashes and measure our marketing, the app uses a few third-party
+  services. They receive technical and usage data — never the details of your attacks (pain level, head areas,
+  symptoms, medications) or your answers about your health.
 
 ## 2. Data that stays on your device
 
-The following is stored in the app's private storage on your phone:
+The following is stored only in the app's private storage on your phone. The app never sends it to us or to third
+parties:
 
 - the name you enter and your answers to the onboarding questions (gender, age range, how long you have had
   migraines, usual attack length, triggers and goals);
 - your attacks: start and end time, pain level, head areas, symptoms, medications with dose and amount, whether a
   medication helped, and the symptoms and medications you add yourself.
-
-Section 3 lists which of these details are also sent to analytics services. Your name is never sent.
 
 "Create a report" makes a text summary of your attacks and opens the Android share menu. The report goes only to the
 app or person you choose, and that app handles it under its own privacy policy.
@@ -34,12 +33,10 @@ You can erase your diary at any time in Settings → Delete all data, or by unin
 
 ## 3. Data collected through third-party services
 
-- **App activity:** which screens and features you use (for example "attack started", "report created", "paywall
-  closed").
-- **Attack details in analytics events:** when you start, log, change or end an attack, the event includes the pain
-  level range, head areas, symptoms and medication names (including the names you type for your own symptoms and
-  medications), medication dose, whether it helped, and a rough time label such as "just now" or "morning".
-- **Onboarding answers:** gender, age range, how long you have had migraines, usual attack length, triggers and goals.
+- **App activity:** which screens and features you use (for example "attack started", "symptoms saved", "report
+  created", "paywall closed") and which onboarding questions you answered or skipped. An event shows that a feature
+  was used, for example that an attack was logged, but never contains your pain level, head areas, symptoms,
+  medications, doses or your answers.
 - **Device and app information:** device model, Android version, language, app version, and identifiers such as the
   Firebase installation ID, app instance ID, Amplitude device ID and, where Android allows it, the advertising ID.
 - **Crash reports and diagnostics:** technical details of crashes and errors.
@@ -51,7 +48,7 @@ You can erase your diary at any time in Settings → Delete all data, or by unin
 ## 4. Why we use this data
 
 - to provide and restore your Premium subscription;
-- to understand which parts of the diary people use and improve them;
+- to understand how the app is used and improve it;
 - to find and fix crashes;
 - to change paywall and limit settings remotely and test which variant works better;
 - to measure the results of our advertising campaigns (for example, how many installs an ad brought).
@@ -63,13 +60,12 @@ We do not sell your data and do not show ads inside the app.
 | Service | Provider | What it receives | Privacy policy |
 |---|---|---|---|
 | Google Play Billing | Google LLC | purchase information | https://policies.google.com/privacy |
-| Firebase Analytics | Google LLC | app activity, attack details, onboarding answers, device information, approximate location | https://firebase.google.com/support/privacy |
-| Firebase Crashlytics, Remote Config | Google LLC | crash reports, device information | https://firebase.google.com/support/privacy |
-| Amplitude | Amplitude, Inc. | app activity, attack details, onboarding answers, device information, approximate location | https://amplitude.com/privacy |
+| Firebase Analytics, Crashlytics, Remote Config | Google LLC | app activity, device information, crash reports, approximate location | https://firebase.google.com/support/privacy |
+| Amplitude | Amplitude, Inc. | app activity, device information, approximate location | https://amplitude.com/privacy |
 | Apphud | Apphud Inc. | purchase information, device identifiers | https://apphud.com/privacy |
 | Meta SDK (app events) | Meta Platforms, Inc. | app installs and launches, purchase events, device identifiers | https://www.facebook.com/privacy/policy |
 
-Meta and Apphud do not receive your attack details or onboarding answers.
+Only the services enabled in the current version of the app receive data.
 
 ## 6. Advertising ID
 
@@ -102,10 +98,9 @@ Android's app sandbox; reports you share are under your control.
 
 ## 11. Health information
 
-Migraine Reporter is a personal diary, not a medical device, and it does not give medical advice. Your diary is kept
-on your device. The attack details listed in section 3 are sent to Firebase Analytics and Amplitude without your
-name, only to understand how the app is used. We never sell this information, never use it for advertising and never
-pass it to Meta.
+Migraine Reporter is a personal diary, not a medical device, and it does not give medical advice. The details of your
+attacks (pain level, head areas, symptoms, medications, doses) and your answers about your migraines are processed
+only on your device. We never receive this information, sell it or use it for advertising.
 
 ## 12. Changes
 
